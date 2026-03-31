@@ -43,7 +43,7 @@ describe('Final Task', () => {
     // SUBMIT 
     FormPage.submitButton.scrollIntoView().click();
 
-    // VALIDATION OF SUBMISSION
+    // VALIDATION 
     cy.contains('td', 'Student Name').siblings('td').should('have.text', 'Martin Onyeche');
     cy.contains('td', 'Student Email').siblings('td').should('have.text', 'martin@test.com');
     cy.contains('td', 'Gender').siblings('td').should('have.text', 'Male');
