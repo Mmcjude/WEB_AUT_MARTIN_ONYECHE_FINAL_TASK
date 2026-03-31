@@ -14,7 +14,7 @@ describe('Final Task', () => {
     cy.get('label[for="gender-radio-1"]').click();
     FormPage.mobile.type('1234567890');
 
-    // DATE (WIDGET - REQUIRED)
+    // DATE )
     FormPage.dateOfBirth.click();
     cy.get('.react-datepicker__year-select').select('1993');
     cy.get('.react-datepicker__month-select').select('February');
@@ -43,7 +43,7 @@ describe('Final Task', () => {
     // SUBMIT (FIXED)
     FormPage.submitButton.scrollIntoView().click();
 
-    // VALIDATION (FIXED)
+    // VALIDATION OF SUBMISSION
     cy.contains('td', 'Student Name').siblings('td').should('have.text', 'Martin Onyeche');
     cy.contains('td', 'Student Email').siblings('td').should('have.text', 'martin@test.com');
     cy.contains('td', 'Gender').siblings('td').should('have.text', 'Male');
