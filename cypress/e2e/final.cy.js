@@ -6,7 +6,7 @@ describe('Final Task', () => {
 
     FormPage.visit();
 
-    // BASIC INFO
+    // INFO
     FormPage.firstName.type('Martin');
     FormPage.lastName.type('Onyeche');
     FormPage.email.type('martin@test.com');
@@ -14,7 +14,7 @@ describe('Final Task', () => {
     cy.get('label[for="gender-radio-1"]').click();
     FormPage.mobile.type('1234567890');
 
-    // DATE )
+    // DATE 
     FormPage.dateOfBirth.click();
     cy.get('.react-datepicker__year-select').select('1993');
     cy.get('.react-datepicker__month-select').select('February');
@@ -26,7 +26,7 @@ describe('Final Task', () => {
     // HOBBY
     cy.get('label[for="hobbies-checkbox-3"]').click();
 
-    // FILE UPLOAD
+    // FILE FOR IMPORT
     FormPage.uploadPicture.selectFile('cypress/files/image.jpg');
 
     // ADDRESS
@@ -40,7 +40,7 @@ describe('Final Task', () => {
     cy.get('#city').click();
     cy.contains('Delhi').click();
 
-    // SUBMIT (FIXED)
+    // SUBMIT 
     FormPage.submitButton.scrollIntoView().click();
 
     // VALIDATION OF SUBMISSION
